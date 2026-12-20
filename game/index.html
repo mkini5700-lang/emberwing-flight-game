@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing — sunset flight over the Cinder Isles</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1b2350; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberwing flight game: pick a mission with keys 1 to 4, press Enter to take off, fly with W A S D, throttle with Shift and Control"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/config.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/flight.js"></script>
+<script src="./src/missions.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/aircraft.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
